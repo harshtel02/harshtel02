@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**harshtel02/harshtel02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Tech First-Year Student | 🔐 Cybersecurity Enthusiast | 💻 Aspiring Developer
 
-Here are some ideas to get you started:
+I'm a freshman diving headfirst into the world of Computer Science, software development, and information security. When I'm not busy with university coursework or writing code, you can usually find me exploring CTFs (Capture The Flag), learning how systems break—and how to secure them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 What I'm Up To
+- 🔭 **Currently learning:** C/C++, Python, and Networking basics
+- 🛡️ **Exploring:** Ethical Hacking, Web Application Security, and Cryptography
+- 🌱 **Goal:** Build solid foundational coding skills while contributing to open-source security tools
+- 💬 **Ask me about:** Anything related to beginner programming, Linux setups, or cool cybersecurity resources!
+
+---
+
+### 🤝 Let's Collaborate!
+I'm always looking to connect with fellow students, developers, and security enthusiasts. Whether you want to team up for a hackathon, practice CTFs together, or discuss a beginner-friendly open-source project, feel free to reach out!
+
+- 💼 **LinkedIn:** www.linkedin.com/in/harsh-telang
+- 📫 **Reach me at:** harshtelang002@gmail.com
+
+*Explore my repositories—feedback and collaboration are always welcome!* 🌟
